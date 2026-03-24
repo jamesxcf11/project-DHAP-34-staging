@@ -1,0 +1,4 @@
+pandas
+pyyaml
+pyarrow
+minio
